@@ -4,6 +4,8 @@
 
 This is a basic responsive website based on a template I created during the freecodecamp [Responsive Web Design](https://www.freecodecamp.org/certification/cevgenerator/responsive-web-design) course.
 
+View the website live at [cevgenerator.com](https://cevgenerator.com/).
+
 ---
 
 ## Features
